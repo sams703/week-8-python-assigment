@@ -1,0 +1,7 @@
+id,title,publish_time,country,confirmed,deaths,recovered,abstract,journal
+1,"COVID-19 in USA","2020-03-01",USA,100,1,0,"This study analyzes the spread of COVID-19 in the USA.","Journal of Infectious Diseases"
+2,"COVID-19 in Italy","2020-03-01",Italy,200,5,10,"COVID-19 outbreak and its impact in Italy.","Lancet"
+3,"COVID-19 Update USA","2020-03-02",USA,150,2,5,"Updated statistics for COVID-19 cases in the USA.","JAMA"
+4,"COVID-19 Update Italy","2020-03-02",Italy,250,8,20,"Updated statistics for COVID-19 cases in Italy.","BMJ"
+5,"COVID-19 Growth USA","2020-03-03",USA,200,3,10,"Growth trends of COVID-19 in the USA.","Nature Medicine"
+6,"COVID-19 Growth Italy","2020-03-03",Italy,300,10,30,"Growth trends of COVID-19 in Italy.","Lancet"
